@@ -3,6 +3,8 @@
 // AI agents, drunk on their own press releases, buy the dip with
 // money they printed — then blame the crash on a hallucinated
 // quantum computer. Specific, surprising, and deadpan.
+// Revision (review pass): re-checked the 280-char gate locally — 180 chars,
+// entry text unchanged.
 // Writes one original prediction to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
